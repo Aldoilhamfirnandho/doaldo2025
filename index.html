@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Doaldoservice — Landing</title>
+  <link rel="stylesheet" href="styles.css" />
+    <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+    rel="stylesheet"
+/>
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+  <!-- Header -->
+  <header id="header" class="header">
+    <div class="container nav">
+      <a href="#" class="logo">Doaldoservice</a>
+      <nav id="navLinks" class="nav-links">
+        <a href="#fitur">Fitur</a>
+        <a href="#jasa">Jasa</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero section" data-reveal="fade-up">
+      <div class="container hero__grid">
+        <div>
+          <h3>Jasa reparasi terpercaya gadget anda</h3>
+          <p class="lead">Cepat, aman, dan terpercaya</p>
+          <ul class="hero__bullets">
+            <li>Pelayanan Cepat</li>
+            <li>Sparepart berkualitas</li>
+            <li>Ramah dikantong</li>
+          </ul>
+          <div class="hero__actions">
+            <a href="#kontak" class="btn btn--primary">Hubungi Kami</a>
+            <a href="#jasa" class="btn btn--link">Lihat Jasa</a>
+          </div>
+        </div>
+        <article class="media-card media-card--square">
+          <!-- Slider -->
+          <div id="heroSlider" class="slider">
+            <div class="slider__track">
+              <div class="slider__slide is-active">
+                <img src="assets/image1.jpeg" alt="HP dan baterai original di meja kerja" loading="lazy" decoding="async" />
+              </div>
+              <div class="slider__slide">
+                <img src="assets/image2.jpeg" alt="MacBook di meja servis dengan YouTube terbuka" loading="lazy" decoding="async" />
+              </div>
+              <div class="slider__slide">
+                <img src="assets/image3.jpeg" alt="Laptop ASUS menyala di meja servis" loading="lazy" decoding="async" />
+              </div>
+              <div class="slider__slide">
+                <img src="assets/image4.jpeg" alt="HP dan baterai original lainnya" loading="lazy" decoding="async" />
+              </div>
+            </div>
+            <button class="slider__btn slider__btn--prev" aria-label="Sebelumnya">‹</button>
+            <button class="slider__btn slider__btn--next" aria-label="Berikutnya">›</button>
+            <div class="slider__dots">
+              <button class="slider__dot is-active" data-slide="0" aria-label="Slide 1"></button>
+              <button class="slider__dot" data-slide="1" aria-label="Slide 2"></button>
+              <button class="slider__dot" data-slide="2" aria-label="Slide 3"></button>
+              <button class="slider__dot" data-slide="3" aria-label="Slide 4"></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Fitur -->
+    <section class="section section--alt" id="fitur">
+      <div class="container">
+        <h4 data-reveal="fade-up">Fitur Unggulan</h4>
+        <div class="grid grid-3">
+          <article class="card" data-reveal="fade-up">
+            <div class="card__icon"><i class="ri-flashlight-line"></i></div>
+            <h5>Pengerjaan Cepat</h5>
+            <div class="card__body">
+              <p>Pengerjaan cepat sesuai kerusakan</p>
+            </div>
+          </article>
+          <article class="card" data-reveal="fade-up">
+            <div class="card__icon"><i class="ri-discount-percent-line"></i></div>
+            <h5>Ramah Dikantong</h5>
+            <div class="card__body">
+              <p>Harga murah kualitas pejabat</p>
+            </div>
+          </article>
+          <article class="card" data-reveal="fade-up">
+            <div class="card__icon"><i class="ri-chat-1-line"></i></div>
+            <h5>Responsif</h5>
+            <div class="card__body">
+              <p>Pelayanan via online cepat dan informatif</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Jasa -->
+    <section class="section" id="jasa">
+      <div class="container">
+        <h4 data-reveal="fade-up">Melayani Jasa Reparasi</h4>
+        <div class="grid grid-2">
+          <article class="card card--jasa" data-reveal="fade-up">
+            <h5>Smartphone</h5>
+            <div class="card__body">
+              <p>Iphone, Xiaomi, Realme, dll</p>
+              <ul>
+                <li>Interface (LCD, Kamera, Speaker, dll)</li>
+                <li>Mainboard (IC, Mesin, dll)</li>
+              </ul>
+            </div>
+          </article>
+          <article class="card card--jasa" data-reveal="fade-up">
+            <h5>Computer</h5>
+            <div class="card__body">
+              <p>PC, PC AIO, iMac, Laptop, MacBook</p>
+              <ul>
+                <li>Interface (LCD, Kamera, Speaker, dll)</li>
+                <li>Mainboard (IC, Mesin, dll)</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontak & Lokasi -->
+    <section class="section" id="kontak">
+      <div class="container">
+        <div class="grid grid-2">
+          <div data-reveal="fade-up">
+            <h4>Langsung Chat</h4>
+            <div class="contact-list">
+              <a class="contact-item" href="https://wa.me/628" target="_blank" rel="noopener">
+                <span class="ci"><i class="ri-whatsapp-line"></i></span>
+                <div>
+                  <strong>WhatsApp</strong>
+                  <div class="muted">+62 812345670</div>
+                </div>
+              </a>
+              <a class="contact-item" href="https://instagram.com/" target="_blank" rel="noopener">
+                <span class="ci"><i class="ri-instagram-line"></i></span>
+                <div>
+                  <strong>Instagram</strong>
+                  <div class="muted">@instagram</div>
+                </div>
+              </a>
+              <a class="contact-item" href="mailto:mail@gmail.com">
+                <span class="ci"><i class="ri-mail-line"></i></span>
+                <div>
+                  <strong>E-mail</strong>
+                  <div class="muted">email@gmail.com</div>
+                </div>
+              </a>
+            </div>
+          </div>
+
+          <div data-reveal="fade-up">
+            <h4>Lokasi</h4>
+            <div class="map-wrap">
+              <iframe class="map" src="https://www.google.com/maps/embed" 
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+            </div>
+            <p class="muted">(Embed Google Maps bisa kamu ganti dengan yang akurat via menu "Bagikan" → "Sematkan peta")</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>© 2025 Doaldoservice. Semua hak cipta.</div>
+      <nav>
+        <a href="#">Privasi</a>
+        <a href="#">Ketentuan</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
